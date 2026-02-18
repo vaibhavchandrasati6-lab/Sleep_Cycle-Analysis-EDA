@@ -1,0 +1,5 @@
+Tools and Technologies used in this project:
+numpy
+pandas
+matplotlib
+seaborn
